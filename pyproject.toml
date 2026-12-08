@@ -2,7 +2,10 @@
 name = "de-project-template"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "psycopg[binary]>=3.3.10",
+    "python-dotenv>=1.2.4",
+]
 
 [dependency-groups]
 dev = [
@@ -20,3 +23,4 @@ select = ["E", "F", "I", "UP", "B"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]
